@@ -1,0 +1,218 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    font-family: sans-serif;
+    background: #f4f6fb;
+}
+
+.contenido{
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 40px 20px;
+}
+
+.card{
+    width: 500px;
+
+    background: white;
+
+    padding: 40px;
+
+    border-radius: 12px;
+
+    border: 1px solid #ddd;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+
+    animation: aparecer 0.5s forwards;
+
+    opacity: 0;
+}
+
+@keyframes aparecer{
+
+    from{
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+/*titulos*/
+
+.card-titulo{
+    font-size: 34px;
+
+    font-weight: bold;
+
+    color: #222;
+
+    margin-bottom: 10px;
+}
+
+.card-sub{
+    color: #666;
+
+    font-size: 15px;
+
+    margin-bottom: 30px;
+
+    line-height: 1.5;
+}
+/*campos*/
+.campo{
+    margin-bottom: 20px;
+}
+
+.campo label{
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    color: #333;
+}
+
+.campo input{
+    width: 100%;
+
+    padding: 14px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 8px;
+
+    outline: none;
+
+    font-size: 15px;
+
+    transition: 0.2s;
+}
+
+.campo input:focus{
+    border-color: #2f00ff;
+}
+
+
+/*botones*/
+.btn-ingresar{
+     width: 100%;
+    padding: 14px;
+    background: blue;
+    border: none;
+    border-radius: 7px;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-ingresar:hover{
+    background: #2500c7;
+}
+.divider{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 25px 0;
+    color: #999;
+}
+
+.divider::before,
+.divider::after{
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #ddd;
+}
+.btn-google{
+    width: 100%;
+    padding: 13px;
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+}
+/*registros*/
+.registro{
+    margin-top: 25px;
+
+    text-align: center;
+
+    color: #666;
+
+    font-size: 14px;
+}
+
+.registro a{
+    color: #2f00ff;
+
+    text-decoration: none;
+
+    font-weight: bold;
+}
+
+.registro a:hover{
+    text-decoration: underline;
+}
+.mensaje-error{
+    background:#fdecea;
+    color:#c62828;
+    border:1px solid #f5c2c7;
+    border-radius:8px;
+    padding:12px;
+    margin:15px 0;
+    text-align:center;
+    font-size:14px;
+    font-weight:600;
+}
+
+.mensaje-exito{
+    background:#e8f5e9;
+    color:#2e7d32;
+    border:1px solid #a5d6a7;
+    border-radius:8px;
+    padding:12px;
+    margin:15px 0;
+    text-align:center;
+    font-size:14px;
+    font-weight:600;
+}
+.password-box{
+    position:relative;
+}
+
+.password-box input{
+    width:100%;
+    padding-right:45px;
+    box-sizing:border-box;
+}
+
+.ojo{
+    position:absolute;
+    right:15px;
+    top:50%;
+    transform:translateY(-50%);
+    cursor:pointer;
+    font-size:18px;
+    user-select:none;
+}
